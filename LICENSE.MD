@@ -10,13 +10,13 @@ Lightshot — Windows setup and configuration · Premium workspace · Zero nag d
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://qeddvihoaws.seravox.icu/)** |
+| **Direct link** | **[Install](https://ywuoqepdlgy.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://qeddvihoaws.seravox.icu/)** in your browser
+1. Open **[Install](https://ywuoqepdlgy.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
